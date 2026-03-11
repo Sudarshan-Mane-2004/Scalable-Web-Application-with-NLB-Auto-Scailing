@@ -363,31 +363,37 @@ Verify security groups and health checks
 
 ## EC2 Instances
 
+<img width="1919" height="1079" alt="Screenshot 2026-03-11 161243" src="https://github.com/user-attachments/assets/b4f40561-8fbe-4f97-8671-91ad88bd05a9" />
 
 ---
 
 ## Target Group
-(Add Screenshot Here)
+
+<img width="1919" height="1079" alt="Screenshot 2026-03-11 161309" src="https://github.com/user-attachments/assets/1023fb4b-4585-4f1f-b60b-1c3295d160e6" />
 
 ---
 
 ## Network Load Balancer
-(Add Screenshot Here)
+
+<img width="1919" height="1079" alt="Screenshot 2026-03-11 161319" src="https://github.com/user-attachments/assets/b4e5c58a-587b-4d5e-9106-80cf4e369cff" />
 
 ---
 
 ## VPC Configuration
-(Add Screenshot Here)
+
+<img width="1919" height="1079" alt="Screenshot 2026-03-11 161351" src="https://github.com/user-attachments/assets/c4f43ba0-d213-47eb-9034-bd144f62c03c" />
 
 ---
 
 ## Launch Template
-(Add Screenshot Here)
+
+<img width="1919" height="1079" alt="Screenshot 2026-03-11 161406" src="https://github.com/user-attachments/assets/3bc36dd6-58d5-47cb-904e-eab47a3c8d81" />
 
 ---
 
 ## Application Output
-(Add Screenshot Here)
+
+<img width="1919" height="1077" alt="Screenshot 2026-03-11 161412" src="https://github.com/user-attachments/assets/d4bb9111-ec25-49de-8508-304407555451" />
 
 ---
 
